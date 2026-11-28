@@ -1,8 +1,12 @@
 <p align="center">
-  <img src="assets/edge-profile-banner.png" alt="EDGE | AGENCY — AI automation, agent systems, developer tools" width="100%" />
+  <img src="assets/edge-profile-banner-v3.png" alt="Kevin Doherty — Edge Agency, London, Ontario. Automation Engineer building AI agent systems with a human approval gate" width="100%" />
 </p>
 
 <h1 align="center">Kevin Doherty</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=D8B25C&center=true&vCenter=true&width=780&lines=Automation+Engineer;I+build+AI+agent+systems+with+a+human+approval+gate;Founder%2C+Edge+Agency" alt="Automation Engineer — I build AI agent systems with a human approval gate — Founder, Edge Agency" />
+</p>
 
 <p align="center"><strong>Automation Engineer | I build AI agent systems with a human approval gate | Founder, Edge Agency (London, Ontario · Remote)</strong></p>
 
@@ -26,9 +30,16 @@ One idea, four systems: a complete capability in a box, with a human approval ga
 | System | What it is | Proof |
 | --- | --- | --- |
 | [Business in a Box: C-Suite](https://github.com/EdgeAgent/agent-company-os) | An AI executive team — CEO, CMO, CRO, COO, CFO, and a Chief Engineer — each with a name, a charter, and a hard approval gate in front of every action. The gate is one `execute` choke point in code: rejected items can never run, and nothing runs twice. | 71 tests passing |
-| Memory in a Box | A five-layer memory system for agents — working, episodic, semantic, procedural, plus a forgetting engine. Facts are stored typed, with a source and a date; corrections supersede instead of piling up, and a context packer assembles the smallest sufficient context under a token budget. | 74.3% token savings measured on its own demo (442 packed vs 1,723 naive tokens) · *repo dropping soon* |
-| Platform in a Box | A local-first sovereign AI platform: one machine, one command, Python standard library only, zero dependencies. Model adapters, JSON workflows, a document store, Memory in a Box integrated — and the same approval gate enforced in code. | 22 tests passing · *repo dropping soon* |
+| [Memory in a Box](https://github.com/EdgeAgent/memory-in-a-box) | A five-layer memory system for agents — working, episodic, semantic, procedural, plus a forgetting engine. Facts are stored typed, with a source and a date; corrections supersede instead of piling up, and a context packer assembles the smallest sufficient context under a token budget. | 74.3% token savings measured on its own demo (442 packed vs 1,723 naive tokens) · 16 tests passing |
+| [Platform in a Box](https://github.com/EdgeAgent/platform-in-a-box) | A local-first sovereign AI platform: one machine, one command, Python standard library only, zero dependencies. Model adapters, JSON workflows, a document store, Memory in a Box integrated — and the same approval gate enforced in code. | 22 tests passing |
 | [Influencer in a Box](https://github.com/EdgeAgent/influencer-in-a-box) | The anti-content-farm AI persona system: one locked persona instead of hundreds of throwaway accounts, anchor-portrait identity checks on every frame, a claims linter that blocks fake income and results claims, a pacing guard that refuses spam cadence — and a hard human approval gate before anything posts. | 25 tests passing |
+
+## By the numbers
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EdgeAgent&show_icons=true&hide_border=true&bg_color=0A1428&title_color=D8B25C&icon_color=D8B25C&text_color=E8ECF3" alt="EdgeAgent's GitHub stats: stars, commits, pull requests, issues and contributions" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdgeAgent&layout=compact&langs_count=6&hide_border=true&bg_color=0A1428&title_color=D8B25C&text_color=E8ECF3" alt="EdgeAgent's most used languages" height="165" />
+</p>
 
 ## Technology toolkit
 
@@ -50,7 +61,7 @@ One idea, four systems: a complete capability in a box, with a human approval ga
 ## Project map
 
 <p align="center">
-  <img src="assets/project-map.png" alt="The EdgeAgent project map: Robot Orchestra as the flagship, over agents at work, a trust layer, a second brain, money systems and a content engine" width="100%" />
+  <img src="assets/edge-project-map-v2.png" alt="The project map: the In-a-Box family, agent frameworks, agents and orchestration, live products and developer tools — every system behind one approval gate" width="100%" />
 </p>
 
 ## Agent frameworks
