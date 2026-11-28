@@ -3,32 +3,32 @@
 </p>
 
 <h1 align="center">Kevin Doherty</h1>
-<h3 align="center">AI Systems Engineer &amp; Automation Architect · EDGE | AGENCY</h3>
+
+<p align="center"><strong>Automation Engineer | I build AI agent systems with a human approval gate | Founder, Edge Agency (London, Ontario · Remote)</strong></p>
 
 <p align="center">
-  <a href="https://edgeagency.pro">Portfolio</a> ·
-  <a href="https://github.com/EdgeAgent?tab=repositories">GitHub Projects</a> ·
-  <a href="https://edgeagency.pro">Contact</a>
+  <a href="https://www.linkedin.com/in/edgeagency/">LinkedIn</a> ·
+  <a href="https://squaresup.ca">SquaresUp</a> ·
+  <a href="https://agencylead.ca">AgencyLead</a> ·
+  <a href="https://github.com/EdgeAgent?tab=repositories">All repositories</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Systems-Agent%20%26%20Multi--Agent-ff6b35?style=for-the-badge&logo=openai&logoColor=white" alt="AI systems and multi-agent" />
-  <img src="https://img.shields.io/badge/Automation-n8n%20%7C%20MCP-ff8a3d?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n and MCP automation" />
-  <img src="https://img.shields.io/badge/Engineering-APIs%20%7C%20Developer%20Tools-18b8d4?style=for-the-badge&logo=github&logoColor=white" alt="APIs and developer tools" />
-</p>
+I build AI agent systems in code — Python and TypeScript, local-first wherever the job allows. The rule in everything I ship: **agents propose, humans approve — enforced in code, not in a prompt.** Nothing sends, posts, spends, or ships without a person's yes, and the gate is a single choke point the tests hold shut.
 
-I build production AI and automation systems. My work connects agents, APIs, and business operations across **multi-agent orchestration, n8n workflows, MCP servers, developer productivity tools, and full-stack applications**—with a focus on clear interfaces, bounded actions, and systems people can understand and operate.
+Before this, I spent years in construction — drywall and steel framing, union Local 675. I still think like a tradesperson: a system either works on site or it doesn't work. That background is a builder's asset, not a footnote.
 
-I’m interested in **AI Automation Engineer, Solutions Engineer, and Developer Productivity Engineer** roles. I bring product-minded engineering from problem framing through implementation, integration, and documentation.
+I'm open to **AI Solutions Engineer** and **Automation Engineer** roles (London, Ontario, or remote), and Edge Agency takes on a small number of client builds at a time.
 
-## The AI Automation Series
+## The In-a-Box family
 
-A two-step open-source series for building AI automation in Python — foundation first, then working agents. Both repositories run their full test suites on fakes: no network, no API keys, no paid model calls.
+One idea, four systems: a complete capability in a box, with a human approval gate in front of anything consequential.
 
-| Step | Repository | What it is | Proof |
-| --- | --- | --- | --- |
-| 1 | [AI Automation Starter Kit](https://github.com/EdgeAgent/ai-automation-starter) | A modular Python foundation: twelve install profiles, an `ai-starter` diagnostics CLI, and a runnable FastAPI + Redis/Celery AI job service with fail-closed auth. | 19 tests passing · Docker quick start |
-| 2 | [AI Automation Agents](https://github.com/EdgeAgent/ai-automation-agents) | Twelve production-pattern agent recipes in build order — lead-list cleaning, quote drafting, document Q&A, inbox triage, lead response, web research, scheduled reporting — tied together by a router, shared local memory, pipelines, and approval gates with tamper-evident receipts. | 102 tests passing · CI green on Python 3.11–3.13 |
+| System | What it is | Proof |
+| --- | --- | --- |
+| [Business in a Box: C-Suite](https://github.com/EdgeAgent/agent-company-os) | An AI executive team — CEO, CMO, CRO, COO, CFO, and a Chief Engineer — each with a name, a charter, and a hard approval gate in front of every action. The gate is one `execute` choke point in code: rejected items can never run, and nothing runs twice. | 71 tests passing |
+| Memory in a Box | A five-layer memory system for agents — working, episodic, semantic, procedural, plus a forgetting engine. Facts are stored typed, with a source and a date; corrections supersede instead of piling up, and a context packer assembles the smallest sufficient context under a token budget. | 74.3% token savings measured on its own demo (442 packed vs 1,723 naive tokens) · *repo dropping soon* |
+| Platform in a Box | A local-first sovereign AI platform: one machine, one command, Python standard library only, zero dependencies. Model adapters, JSON workflows, a document store, Memory in a Box integrated — and the same approval gate enforced in code. | 22 tests passing · *repo dropping soon* |
+| [Influencer in a Box](https://github.com/EdgeAgent/influencer-in-a-box) | The anti-content-farm AI persona system: one locked persona instead of hundreds of throwaway accounts, anchor-portrait identity checks on every frame, a claims linter that blocks fake income and results claims, a pacing guard that refuses spam cadence — and a hard human approval gate before anything posts. | 25 tests passing |
 
 ## Technology toolkit
 
@@ -47,77 +47,55 @@ A two-step open-source series for building AI automation in Python — foundatio
 
 **Core strengths:** agent and workflow architecture · REST APIs and webhooks · MCP tool interfaces · human-in-the-loop controls · secure browser tooling · service integration · CI/CD · technical documentation.
 
-## Automation in production
-
-The work that's actually running, not just built:
-
-| System | What it does every day | Proof |
-| --- | --- | --- |
-| [Hermes Lead Engine](https://agencylead.ca) | Governed outreach for AgencyLead.ca: business discovery, dedup and never-contact scrub checks enforced in code before every send, over Cloudflare's email API. | 50 sends/day hard cap · zero duplicate sends since the gate went in |
-| [n8n Workflow Portfolio](https://github.com/EdgeAgent/edge-automation-portfolio) | Production n8n blueprints: lead capture and enrichment, CRM follow-up, content operations — importable workflows with credentials kept in n8n, never in the exports. | Curated from live client-style builds |
-| [GHL Pro MCP](https://github.com/EdgeAgent/ghl-pro-mcp) | Lets AI tools run GoHighLevel CRM work — lead scoring, pipeline analytics, workflow triggers — through one MCP server. | Working MCP server, public repo |
-
 ## Project map
 
 <p align="center">
   <img src="assets/project-map.png" alt="The EdgeAgent project map: Robot Orchestra as the flagship, over agents at work, a trust layer, a second brain, money systems and a content engine" width="100%" />
 </p>
 
-## Selected work
+## Agent frameworks
 
-| Project | Overview | Stack / focus |
+The frameworks lead, because they're the work everything else stands on.
+
+| Project | What it is | Proof / stack |
 | --- | --- | --- |
-| [Robot Orchestra](https://github.com/EdgeAgent/robot-orchestra) | Local-first Windows multi-agent desktop copilot: a floating robot head (Roboto) delegates to agents working in their own watchable sandbox screens. Version 0.7.2 out now — 175+ release downloads. [Download](https://github.com/EdgeAgent/robot-orchestra/releases/latest) · [getrobotorchestra.com](https://getrobotorchestra.com) | Electron · React/TypeScript · Ollama · Hermes/OpenRouter |
-| [AI Rollout Pack](https://github.com/EdgeAgent/ai-rollout-pack) | The adoption layer: put an AI employee to work inside a small business — lane one-pagers, a governance sheet with approval gates and a kill switch, a staff guide, and a zero-dependency CLI that scaffolds the whole rollout and lints it against 7 governance rules. Fully worked fictional example plus a sanitized case study of the real pattern. 21/21 tests passing. | Python · Templates · Governance |
+| [AI Automation Starter Kit](https://github.com/EdgeAgent/ai-automation-starter) | A modular Python foundation: twelve install profiles, an `ai-starter` diagnostics CLI, and a runnable FastAPI + Redis/Celery AI job service with fail-closed auth. | 19 tests passing · Docker quick start |
+| [AI Automation Agents](https://github.com/EdgeAgent/ai-automation-agents) | Twelve production-pattern agent recipes in build order — lead-list cleaning, quote drafting, document Q&A, inbox triage, lead response, web research, scheduled reporting — tied together by a router, shared local memory, pipelines, and approval gates with tamper-evident receipts. Both series repos run their full test suites on fakes: no network, no API keys, no paid model calls. | 102 tests passing · CI green on Python 3.11–3.13 |
+| [Battle Court](https://github.com/EdgeAgent/multi-cli-framework) | Multi-CLI agent framework: parallel coding agents work in isolated sandboxes and a Verdict Layer judges the results — winners are staged for human approval, never auto-merged or shipped. | 61/61 tests passing · Python · Agent orchestration · Evaluation |
+| [EVOLVELOOP](https://github.com/EdgeAgent/evoloop-framework) | Self-immune agent framework: failures become antibodies (tests and guards), and the system evolves one human-approved rule change per cycle around an immutable safety core. | 38 tests passing · Python · Agent safety |
+| Clockwork | The AI employee, start to finish: clocks in on its own, gathers context, memory and skills, waits for approval, executes, checks, and remembers. | Python · CLI · SQLite · Agent framework |
+
+## Agents & orchestration
+
+| Project | What it is | Proof / stack |
+| --- | --- | --- |
+| [Robot Orchestra](https://github.com/EdgeAgent/robot-orchestra) | Local-first Windows multi-agent desktop copilot: a floating robot head (Roboto) delegates to agents working in their own watchable sandbox screens. [Download](https://github.com/EdgeAgent/robot-orchestra/releases/latest) · [getrobotorchestra.com](https://getrobotorchestra.com) | Version 0.7.2 · 175+ release downloads · Electron · React/TypeScript · Ollama |
 | [Swarm Desk](https://github.com/EdgeAgent/swarm-desk) | A multi-persona research desk: agent seats debate a question from opposing seats, predictions are frozen in an experiment ledger and scored against what actually happened. Paper and simulation only — it researches and keeps score; it does not trade. Plugs into any agent via MCP, HTTP or Python. | Python · MCP · Multi-agent systems |
-| [Battle Court](https://github.com/EdgeAgent/multi-cli-framework) | Multi-CLI agent framework: parallel coding agents work in isolated sandboxes and a Verdict Layer judges the results — winners are staged for human approval, never auto-merged or shipped. 61/61 tests passing. | Python · Agent orchestration · Evaluation |
-| [EVOLVELOOP](https://github.com/EdgeAgent/evoloop-framework) | Self-immune agent framework: failures become antibodies (tests and guards), and the system evolves one human-approved rule change per cycle around an immutable safety core. 38 tests passing. | Python · Agent safety · Testing |
-| [Hermes Caller](https://github.com/EdgeAgent/hermes-caller-framework) | Agent-phone cold-calling framework: scrub/DNC filtering first, approval-gated call packets, scripted outreach and wholesale modes. 65 tests passing. | Python · Voice agents · Compliance gates |
-| [PROOF](https://github.com/EdgeAgent/agent-proof-framework) | The agent receipt layer: every agent run produces a hash-chained, verifiable proof of what it did, what it touched, and what it returned. 6/6 tests passing. | Python · Provenance · Audit |
-| [Agent Wallet](https://github.com/EdgeAgent/agent-wallet-framework) | A spending wallet for agent frameworks: per-spend and daily caps, a kill switch, and funding intents only — agents propose spend, humans fund it. Hard caps: $25 per spend, $100 per day · 12/12 tests passing. | Python · Agent safety · Payments |
-| [WRECK](https://github.com/EdgeAgent/WRECK) | Web Reverse Engineering & Cloning Kit — an extensible, evidence-first toolkit for studying how websites work under the hood. | Developer tooling · Web research |
-| [Hermes Lead Engine · AgencyLead.ca](https://agencylead.ca) | Production lead pipeline behind AgencyLead.ca: business discovery, dedup and never-contact scrub enforcement, verified outreach sends, and a 50/day governed cap enforced before every send. *(Private client system.)* | Python · Cloudflare · Lead generation |
-| [BrainScan](https://github.com/EdgeAgent/BrainScan) | Auto-scanning second brain: watches your documents, answers with citations, or refuses. *(Private.)* | Python · Qdrant · Docling · FastAPI · RAG |
-| [Clockwork](https://github.com/EdgeAgent/Clockwork) | AI employee framework: clocks in on its own, gathers context, memory and skills, waits for approval, executes, checks, and remembers. *(Private.)* | Python · CLI · SQLite · Agent framework |
+| [Hermes Caller](https://github.com/EdgeAgent/hermes-caller-framework) | Agent-phone cold-calling framework: scrub/DNC filtering first, approval-gated call packets, scripted outreach and wholesale modes. | 65 tests passing · Python · Voice agents · Compliance gates |
+| [Hermes Business Harness](https://github.com/EdgeAgent/hermes-business-harness) | A provider-neutral autonomous business harness with specialist sub-agents, workflow loops, approval gates, skills, prompts, and distribution-ready operations. | Python · Agent harness · Approval gates |
+
+## Live products
+
+| Product | What it is |
+| --- | --- |
+| [SquaresUp](https://squaresup.ca) | Roofing measurement and quoting software, live and public. Published accuracy benchmark measured across 621 London, Ontario homes (sloped-area median difference 3.6% against an independent LiDAR method). One flat price: $79 CAD. |
+| [AgencyLead.ca](https://agencylead.ca) | Off-market real-estate lead service: every lead sourced direct from the owner and fully underwritten — owner phone, equity, comps, ARV, rehab, rent, NOI, ROI, cap rate — delivered as a branded one-page document. |
+| Phone Hands | An AI phone receptionist that answers, books, and confirms appointments for small businesses. [Product page](https://agencylead.ca/receptionist) |
+
+## Developer tools
+
+| Project | What it is | Proof / stack |
+| --- | --- | --- |
+| [API Lens](https://github.com/EdgeAgent/api-lens) | Record a site's API calls, group them into endpoints, and export OpenAPI + typed clients. Local-first Chrome extension. | JavaScript · Chrome extension · OpenAPI |
+| [Agent Wallet](https://github.com/EdgeAgent/agent-wallet-framework) | A spending wallet for agent frameworks: per-spend and daily caps, a kill switch, and funding intents only — agents propose spend, humans fund it. Hard caps: $25 per spend, $100 per day. | 12/12 tests passing · Python · Agent safety · Payments |
+| [PROOF](https://github.com/EdgeAgent/agent-proof-framework) | The agent receipt layer: every agent run produces a hash-chained, verifiable proof of what it did, what it touched, and what it returned. | 6/6 tests passing · Python · Provenance · Audit |
+| [WRECK](https://github.com/EdgeAgent/WRECK) | Web Reverse Engineering & Cloning Kit — an extensible, evidence-first LLM agent framework for studying how websites work under the hood. | TypeScript · Developer tooling · Web research |
+| [WiFi Doctor](https://github.com/EdgeAgent/wifi-doctor) | Read-only Wi-Fi diagnostics CLI: speed vs your plan, crowded channels, and every device on your network. Fixes only with your OK. | 22/22 tests passing · Python · CLI · Networking |
 | [Feels Illegal](https://www.youtube.com/@FeelsIllegalMoney) | AI content pipeline and YouTube channel: stick-figure Shorts that break down money plays and name the catch — script, local AI voice, animated scenes, published with full SEO packs. Three new Shorts daily. | Python · FFmpeg · AI video |
-| [Lead Automation Platform Case Study](https://github.com/EdgeAgent/lead-automation-platform-case-study) | Sanitized case study of event-driven lead capture, payment verification, CRM enrichment, outreach, and operations reporting. | Cloudflare Workers · Python · REST APIs · Webhooks |
-| [GHL Pro MCP](https://github.com/EdgeAgent/ghl-pro-mcp) | MCP server connecting AI tools to GoHighLevel CRM workflows, lead scoring, and analytics. | MCP · APIs · CRM |
-| [API Scout](https://github.com/EdgeAgent/api-scout) | Local-first catalog and CLI for discovering free APIs and free-tier LLM providers. | Developer tooling · APIs · local-first |
-| [PhoneOps](https://github.com/EdgeAgent/kevin-muse-phone-lab) | Local operations console for a fleet of eight phone workers: per-phone screens, app state and task status, Android emulator control via ADB, and isolated per-phone browser sessions — local-first and approval-bounded. | Python · Android/ADB · Ollama |
-| [OpenAvatar](https://github.com/EdgeAgent/OpenAvatar) | Animated avatar framework: pick, describe, or upload a character and it comes alive in a phone-call window — local speech in and out (Whisper + Piper), nothing leaves the machine. | Python · Local AI · Voice |
-| [Pocket Pip](https://github.com/EdgeAgent/pocket-pip) | Desk companion display: a small always-on screen that shows an agent's face, current status, and step progress, driven by a local bridge server. | Python · Hardware displays |
-| [Agent Phone Skill](https://github.com/EdgeAgent/agent-phone-skill) | Gives an AI agent a phone: outbound conversational calls and AI receptionists via Vapi, scripted calls and SMS via Twilio, in-call appointment booking, approval gates, and spend tracking. | Python · Vapi · Twilio |
-| [WiFi Doctor](https://github.com/EdgeAgent/wifi-doctor) | Read-only Wi-Fi diagnostics CLI: two gated prompts, standard library only, safe to hand to support staff. 22/22 tests passing. | Python · CLI · Networking |
-
-
-## Project gallery
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/EdgeAgent/robot-orchestra"><img src="assets/projects/robot-orchestra.png" alt="Robot Orchestra" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/EdgeAgent/swarm-desk"><img src="assets/projects/swarm-desk.png" alt="Swarm Desk" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/EdgeAgent/multi-cli-framework"><img src="assets/projects/battle-court.png" alt="Battle Court" width="100%" /></a></td>
-    <td><a href="https://github.com/EdgeAgent/evoloop-framework"><img src="assets/projects/evolveloop.png" alt="EVOLVELOOP" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/EdgeAgent/hermes-caller-framework"><img src="assets/projects/hermes-caller.png" alt="Hermes Caller" width="100%" /></a></td>
-    <td><a href="https://github.com/EdgeAgent/agent-proof-framework"><img src="assets/projects/agent-proof.png" alt="PROOF" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/EdgeAgent/agent-wallet-framework"><img src="assets/projects/agent-wallet.png" alt="Agent Wallet" width="100%" /></a></td>
-    <td><a href="https://www.youtube.com/@FeelsIllegalMoney"><img src="assets/projects/feels-illegal.png" alt="Feels Illegal" width="100%" /></a></td>
-  </tr>
-</table>
 
 ## System design
 
-I favor clear boundaries over opaque “magic”: an explicit entry point, a scoped orchestrator, narrowly defined agent and tool capabilities, and an approval checkpoint where actions need human judgment. Integrations use stable contracts, and logs capture outcomes for debugging and handoff.
-
-<p align="center">
-  <img src="assets/ai-automation-architecture.png" alt="AI automation architecture: entry points, orchestration, AI agents and MCP tools, business systems, approval, and observability" width="100%" />
-</p>
+I favor clear boundaries over opaque "magic": an explicit entry point, a scoped orchestrator, narrowly defined agent and tool capabilities, and an approval checkpoint where actions need human judgment. Integrations use stable contracts, and logs capture outcomes for debugging and handoff.
 
 <details>
 <summary><strong>Architecture source (Mermaid)</strong></summary>
@@ -161,17 +139,11 @@ flowchart LR
 ```
 </details>
 
-## Getting started with the projects
-
-- **n8n workflows:** clone the [portfolio](https://github.com/EdgeAgent/edge-automation-portfolio), select a workflow under `workflows/`, import its JSON into n8n, configure the required credentials in n8n’s credential manager, then test with representative data before activation.
-- **Flagship automations:** clone [EDGE-AGENCYAutomations-n8n](https://github.com/EdgeAgent/EDGE-AGENCYAutomations-n8n), choose a documented workflow, import the JSON, configure only its required integrations, and validate triggers and approval steps before enabling production runs.
-- **Agent service:** use the [JARVIS Department Agent README](https://github.com/EdgeAgent/jarvis-department-agent) for environment setup and local run instructions; it documents the service-specific requirements.
-
-Keep secrets in environment configuration or the platform’s credential store—never in committed workflow exports. Validate API permissions, failure handling, and review gates in a test environment before connecting live systems. Project-specific runtime and deployment instructions remain authoritative in each repository.
-
 ## Engineering principles
 
 **Inspectable by default.** I aim to make capabilities, assumptions, and system boundaries visible. Practical delivery means a reproducible setup, scoped integrations, useful error handling, clear docs, and appropriate human review—not just an impressive demo.
+
+**The gate is the product.** Agents that can act without a human yes are a liability dressed as a feature. Every system above is built so the consequential step waits for approval — in code, with tests holding it shut.
 
 ---
 
