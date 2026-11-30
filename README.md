@@ -24,6 +24,14 @@ Before this, I spent years in construction — drywall and steel framing, union 
 
 I'm open to **AI Solutions Engineer** and **Automation Engineer** roles (London, Ontario, or remote), and Edge Agency takes on a small number of client builds at a time.
 
+## Selected work
+
+| # | Project | What it is |
+| --- | --- | --- |
+| 1 | [Business in a Box: C-Suite](https://github.com/EdgeAgent/agent-company-os) | An AI executive team with specialist roles and code-enforced approval gates. |
+| 2 | [Memory in a Box](https://github.com/EdgeAgent/memory-in-a-box) | A layered, source-grounded memory system with measured token savings. |
+| 3 | [Robot Orchestra](https://github.com/EdgeAgent/robot-orchestra) | A local-first Windows desktop copilot with a draggable robot head, agent delegation, browser scanning, Ollama support and a [Windows installer](https://github.com/EdgeAgent/robot-orchestra/releases/latest). |
+
 ---
 
 ## The In-a-Box family
