@@ -11,10 +11,10 @@
 <p align="center"><strong>Automation Engineer | I build AI agent systems with a human approval gate | Founder, Edge Agency (London, Ontario · Remote)</strong></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/edgeagency/">LinkedIn</a> ·
-  <a href="https://squaresup.ca">SquaresUp</a> ·
-  <a href="https://agencylead.ca">AgencyLead</a> ·
-  <a href="https://github.com/EdgeAgent?tab=repositories">All repositories</a>
+  <a href="https://www.linkedin.com/in/edgeagency/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Kevin Doherty on LinkedIn" /></a>
+  <a href="https://squaresup.ca"><img src="https://img.shields.io/badge/SquaresUp-0A1428?style=flat-square" alt="SquaresUp — roofing measurement and quoting software" /></a>
+  <a href="https://agencylead.ca"><img src="https://img.shields.io/badge/AgencyLead-0A1428?style=flat-square" alt="AgencyLead.ca — off-market real-estate lead service" /></a>
+  <a href="https://github.com/EdgeAgent?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-20232A?style=flat-square&logo=github&logoColor=white" alt="All of EdgeAgent's repositories" /></a>
 </p>
 
 I build AI agent systems in code — Python and TypeScript, local-first wherever the job allows. The rule in everything we ship at Edge Agency: **agents propose, humans approve — enforced in code, not in a prompt.** Nothing sends, posts, spends, or ships without a person's yes, and the gate is a single choke point the tests hold shut.
@@ -22,6 +22,8 @@ I build AI agent systems in code — Python and TypeScript, local-first wherever
 Before this, I spent years in construction — drywall and steel framing, union Local 675. I still think like a tradesperson: a system either works on site or it doesn't work. That background is a builder's asset, not a footnote.
 
 I'm open to **AI Solutions Engineer** and **Automation Engineer** roles (London, Ontario, or remote), and Edge Agency takes on a small number of client builds at a time.
+
+---
 
 ## The In-a-Box family
 
@@ -36,9 +38,15 @@ One idea, six systems: a complete capability in a box, with a human approval gat
 | [Influencer in a Box](https://github.com/EdgeAgent/influencer-in-a-box) | The AI-influencer build as a working system: a locked character bible, one anchor portrait as the identity reference for every generation, a human-approval gate before anything posts, and monetization gates opened strictly in order. The persona is always an original, labelled-virtual adult character. | Python · approval-gated content engine |
 | Automotive Intelligence | A dealership management and customer-engagement platform: a unified lead inbox (AutoTrader, Kijiji, Facebook) with lead scoring and prioritization, full inventory management with bulk import/export, real-time customer chat, and integrations for Slack, Zapier, DealerSocket, CDK Global and Reynolds & Reynolds. | Python · Flask · SQLAlchemy · REST API + webhooks |
 
+---
+
 ## The Harness
 
-[The Harness](https://github.com/EdgeAgent/the-harness) is Edge Agency's oversight console: one page per business, each run by a manager agent with its own crew, an approval strip up front, and every consequential action waiting on a human yes. It is where the systems above are watched and steered day to day. 164 tests passing.
+| Project | What it is | Proof |
+| --- | --- | --- |
+| [The Harness](https://github.com/EdgeAgent/the-harness) | Edge Agency's oversight console: one page per business, each run by a manager agent with its own crew, an approval strip up front, and every consequential action waiting on a human yes. It is where the systems above are watched and steered day to day. | 164 tests passing |
+
+---
 
 ## By the numbers
 
@@ -47,9 +55,11 @@ One idea, six systems: a complete capability in a box, with a human approval gat
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdgeAgent&layout=compact&langs_count=6&hide_border=true&bg_color=0A1428&title_color=D8B25C&icon_color=D8B25C&text_color=E8ECF3" alt="EdgeAgent's most used languages" height="165" />
 </p>
 
+---
+
 ## Technology toolkit
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -64,11 +74,15 @@ One idea, six systems: a complete capability in a box, with a human approval gat
 
 **Core strengths:** agent and workflow architecture · REST APIs and webhooks · MCP tool interfaces · human-in-the-loop controls · secure browser tooling · service integration · CI/CD · technical documentation.
 
+---
+
 ## Project map
 
 <p align="center">
   <img src="assets/edge-project-map-v2.png" alt="The project map: the In-a-Box family, agent frameworks, agents and orchestration, live products and developer tools — every system behind one approval gate" width="100%" />
 </p>
+
+---
 
 ## Agent frameworks
 
@@ -82,6 +96,8 @@ The frameworks lead, because they're the work everything else stands on.
 | [EVOLVELOOP](https://github.com/EdgeAgent/evoloop-framework) | Self-immune agent framework: failures become antibodies (tests and guards), and the system evolves one human-approved rule change per cycle around an immutable safety core. | 38 tests passing · Python · Agent safety |
 | Clockwork | The AI employee, start to finish: clocks in on its own, gathers context, memory and skills, waits for approval, executes, checks, and remembers. | Python · CLI · SQLite · Agent framework |
 
+---
+
 ## Agents & orchestration
 
 | Project | What it is | Proof / stack |
@@ -91,6 +107,8 @@ The frameworks lead, because they're the work everything else stands on.
 | [Hermes Caller](https://github.com/EdgeAgent/hermes-caller-framework) | Agent-phone cold-calling framework: scrub/DNC filtering first, approval-gated call packets, scripted outreach and wholesale modes. | 65 tests passing · Python · Voice agents · Compliance gates |
 | [Hermes Business Harness](https://github.com/EdgeAgent/hermes-business-harness) | A provider-neutral autonomous business harness with specialist sub-agents, workflow loops, approval gates, skills, prompts, and distribution-ready operations. | Python · Agent harness · Approval gates |
 
+---
+
 ## Live products
 
 | Product | What it is |
@@ -98,6 +116,8 @@ The frameworks lead, because they're the work everything else stands on.
 | [SquaresUp](https://squaresup.ca) | Roofing measurement and quoting software, live and public. Published accuracy benchmark measured across 621 London, Ontario homes (sloped-area median difference 3.6% against an independent LiDAR method). One flat price: $79 CAD. |
 | [AgencyLead.ca](https://agencylead.ca) | Off-market real-estate lead service: every lead sourced direct from the owner and fully underwritten — owner phone, equity, comps, ARV, rehab, rent, NOI, ROI, cap rate — delivered as a branded one-page document. |
 | Phone Hands | An AI phone receptionist that answers, books, and confirms appointments for small businesses — 87 tests passing. [Product page](https://agencylead.ca/receptionist) |
+
+---
 
 ## Developer tools
 
@@ -109,6 +129,8 @@ The frameworks lead, because they're the work everything else stands on.
 | [WRECK](https://github.com/EdgeAgent/WRECK) | Web Reverse Engineering & Cloning Kit — an extensible, evidence-first LLM agent framework for studying how websites work under the hood. | TypeScript · Developer tooling · Web research |
 | [WiFi Doctor](https://github.com/EdgeAgent/wifi-doctor) | Read-only Wi-Fi diagnostics CLI: speed vs your plan, crowded channels, and every device on your network. Fixes only with your OK. | 22/22 tests passing · Python · CLI · Networking |
 | [Feels Illegal](https://www.youtube.com/@FeelsIllegalMoney) | AI content pipeline and YouTube channel: stick-figure Shorts that break down money plays and name the catch — script, local AI voice, animated scenes, published with full SEO packs. Three new Shorts daily. | Python · FFmpeg · AI video |
+
+---
 
 ## System design
 
@@ -155,6 +177,8 @@ flowchart LR
   APIX --> OBS
 ```
 </details>
+
+---
 
 ## Engineering principles
 
