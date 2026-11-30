@@ -17,7 +17,7 @@
   <a href="https://github.com/EdgeAgent?tab=repositories">All repositories</a>
 </p>
 
-I build AI agent systems in code — Python and TypeScript, local-first wherever the job allows. The rule in everything I ship: **agents propose, humans approve — enforced in code, not in a prompt.** Nothing sends, posts, spends, or ships without a person's yes, and the gate is a single choke point the tests hold shut.
+I build AI agent systems in code — Python and TypeScript, local-first wherever the job allows. The rule in everything we ship at Edge Agency: **agents propose, humans approve — enforced in code, not in a prompt.** Nothing sends, posts, spends, or ships without a person's yes, and the gate is a single choke point the tests hold shut.
 
 Before this, I spent years in construction — drywall and steel framing, union Local 675. I still think like a tradesperson: a system either works on site or it doesn't work. That background is a builder's asset, not a footnote.
 
@@ -25,20 +25,26 @@ I'm open to **AI Solutions Engineer** and **Automation Engineer** roles (London,
 
 ## The In-a-Box family
 
-One idea, four systems: a complete capability in a box, with a human approval gate in front of anything consequential.
+One idea, six systems: a complete capability in a box, with a human approval gate in front of anything consequential.
 
 | System | What it is | Proof |
 | --- | --- | --- |
 | [Business in a Box: C-Suite](https://github.com/EdgeAgent/agent-company-os) | An AI executive team — CEO, CMO, CRO, COO, CFO, and a Chief Engineer — each with a name, a charter, and a hard approval gate in front of every action. The gate is one `execute` choke point in code: rejected items can never run, and nothing runs twice. | 71 tests passing |
 | [Memory in a Box](https://github.com/EdgeAgent/memory-in-a-box) | A five-layer memory system for agents — working, episodic, semantic, procedural, plus a forgetting engine. Facts are stored typed, with a source and a date; corrections supersede instead of piling up, and a context packer assembles the smallest sufficient context under a token budget. | 74.3% token savings measured on its own demo (442 packed vs 1,723 naive tokens) · 16 tests passing |
 | [Platform in a Box](https://github.com/EdgeAgent/platform-in-a-box) | A local-first sovereign AI platform: one machine, one command, Python standard library only, zero dependencies. Model adapters, JSON workflows, a document store, Memory in a Box integrated — and the same approval gate enforced in code. | 22 tests passing |
+| [Panel in a Box](https://github.com/EdgeAgent/panel-in-a-box) | A simulated review panel that scores outside-facing copy before it ships — the same gate Edge Agency runs its own outreach and product copy through. Every verdict carries a SIMULATED header; it advises, a human decides. | 44 tests passing |
+| [Influencer in a Box](https://github.com/EdgeAgent/influencer-in-a-box) | The AI-influencer build as a working system: a locked character bible, one anchor portrait as the identity reference for every generation, a human-approval gate before anything posts, and monetization gates opened strictly in order. The persona is always an original, labelled-virtual adult character. | Python · approval-gated content engine |
 | Automotive Intelligence | A dealership management and customer-engagement platform: a unified lead inbox (AutoTrader, Kijiji, Facebook) with lead scoring and prioritization, full inventory management with bulk import/export, real-time customer chat, and integrations for Slack, Zapier, DealerSocket, CDK Global and Reynolds & Reynolds. | Python · Flask · SQLAlchemy · REST API + webhooks |
+
+## The Harness
+
+[The Harness](https://github.com/EdgeAgent/the-harness) is Edge Agency's oversight console: one page per business, each run by a manager agent with its own crew, an approval strip up front, and every consequential action waiting on a human yes. It is where the systems above are watched and steered day to day. 164 tests passing.
 
 ## By the numbers
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=EdgeAgent&show_icons=true&hide_border=true&bg_color=0A1428&title_color=D8B25C&icon_color=D8B25C&text_color=E8ECF3" alt="EdgeAgent's GitHub stats: stars, commits, pull requests, issues and contributions" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdgeAgent&layout=compact&langs_count=6&hide_border=true&bg_color=0A1428&title_color=D8B25C&text_color=E8ECF3" alt="EdgeAgent's most used languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdgeAgent&layout=compact&langs_count=6&hide_border=true&bg_color=0A1428&title_color=D8B25C&icon_color=D8B25C&text_color=E8ECF3" alt="EdgeAgent's most used languages" height="165" />
 </p>
 
 ## Technology toolkit
@@ -80,7 +86,7 @@ The frameworks lead, because they're the work everything else stands on.
 
 | Project | What it is | Proof / stack |
 | --- | --- | --- |
-| [Robot Orchestra](https://github.com/EdgeAgent/robot-orchestra) | Local-first Windows multi-agent desktop copilot: a floating robot head (Roboto) delegates to agents working in their own watchable sandbox screens. [Download](https://github.com/EdgeAgent/robot-orchestra/releases/latest) · [getrobotorchestra.com](https://getrobotorchestra.com) | Version 0.7.2 · 175+ release downloads · Electron · React/TypeScript · Ollama |
+| [Robot Orchestra](https://github.com/EdgeAgent/robot-orchestra) | Local-first Windows multi-agent desktop copilot: a floating robot head (Roboto) delegates to agents working in their own watchable sandbox screens. [Download](https://github.com/EdgeAgent/robot-orchestra/releases/latest) · [getrobotorchestra.com](https://getrobotorchestra.com) | 213 release downloads · Electron · React/TypeScript · Ollama |
 | [Swarm Desk](https://github.com/EdgeAgent/swarm-desk) | A multi-persona research desk: agent seats debate a question from opposing seats, predictions are frozen in an experiment ledger and scored against what actually happened. Paper and simulation only — it researches and keeps score; it does not trade. Plugs into any agent via MCP, HTTP or Python. | Python · MCP · Multi-agent systems |
 | [Hermes Caller](https://github.com/EdgeAgent/hermes-caller-framework) | Agent-phone cold-calling framework: scrub/DNC filtering first, approval-gated call packets, scripted outreach and wholesale modes. | 65 tests passing · Python · Voice agents · Compliance gates |
 | [Hermes Business Harness](https://github.com/EdgeAgent/hermes-business-harness) | A provider-neutral autonomous business harness with specialist sub-agents, workflow loops, approval gates, skills, prompts, and distribution-ready operations. | Python · Agent harness · Approval gates |
@@ -91,7 +97,7 @@ The frameworks lead, because they're the work everything else stands on.
 | --- | --- |
 | [SquaresUp](https://squaresup.ca) | Roofing measurement and quoting software, live and public. Published accuracy benchmark measured across 621 London, Ontario homes (sloped-area median difference 3.6% against an independent LiDAR method). One flat price: $79 CAD. |
 | [AgencyLead.ca](https://agencylead.ca) | Off-market real-estate lead service: every lead sourced direct from the owner and fully underwritten — owner phone, equity, comps, ARV, rehab, rent, NOI, ROI, cap rate — delivered as a branded one-page document. |
-| Phone Hands | An AI phone receptionist that answers, books, and confirms appointments for small businesses. [Product page](https://agencylead.ca/receptionist) |
+| Phone Hands | An AI phone receptionist that answers, books, and confirms appointments for small businesses — 87 tests passing. [Product page](https://agencylead.ca/receptionist) |
 
 ## Developer tools
 
