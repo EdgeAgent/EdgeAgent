@@ -24,6 +24,11 @@ Before this, I spent years in construction — drywall and steel framing, union 
 
 I'm open to **AI Solutions Engineer** and **Automation Engineer** roles (London, Ontario, or remote), and Edge Agency takes on a small number of client builds at a time.
 
+## Currently
+
+- **OpenAI OpenWorks** — applying to bring OpenWorks workshops to London, Ontario: hands-on AI help for local small businesses.
+- **Western University** — pursuing the AI Automation certificate through Better Jobs Ontario.
+
 ## Selected work
 
 | # | Project | What it is |
@@ -57,6 +62,14 @@ One idea, six systems: a complete capability in a box, with a human approval gat
 
 ---
 
+## Self-hosted infrastructure
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [EDGESERVER](https://github.com/EdgeAgent/edgeserver) | The self-hosted AI stack the agency's systems run on: Open WebUI, LiteLLM, n8n and Qdrant on local hardware. Models, workflows and data stay on our own machines — the machine room behind the work above. | Shell · Docker · Self-hosting / DevOps |
+
+---
+
 ## By the numbers
 
 <p align="center">
@@ -75,13 +88,15 @@ One idea, six systems: a complete capability in a box, with a human approval gat
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square" alt="Make" />
+  <img src="https://img.shields.io/badge/GoHighLevel-0A1428?style=flat-square" alt="GoHighLevel" />
   <img src="https://img.shields.io/badge/MCP-Tool%20Integrations-ff6b35?style=flat-square" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Cloud-Infrastructure-18b8d4?style=flat-square&logo=icloud&logoColor=white" alt="Cloud infrastructure" />
   <img src="https://img.shields.io/badge/Chrome-Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome extensions" />
   <img src="https://img.shields.io/badge/Full--Stack-Product%20Engineering-20232A?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Full-stack development" />
 </p>
 
-**Core strengths:** agent and workflow architecture · REST APIs and webhooks · MCP tool interfaces · human-in-the-loop controls · secure browser tooling · service integration · CI/CD · technical documentation.
+**Core strengths:** AI agents · n8n, Make and GoHighLevel automations · API integrations · self-hosting / DevOps · agent and workflow architecture · REST APIs and webhooks · MCP tool interfaces · human-in-the-loop controls · secure browser tooling · service integration · CI/CD · technical documentation.
 
 ---
 
@@ -195,6 +210,12 @@ flowchart LR
 **Inspectable by default.** I aim to make capabilities, assumptions, and system boundaries visible. Practical delivery means a reproducible setup, scoped integrations, useful error handling, clear docs, and appropriate human review—not just an impressive demo.
 
 **The gate is the product.** Agents that can act without a human yes are a liability dressed as a feature. Every system above is built so the consequential step waits for approval — in code, with tests holding it shut.
+
+---
+
+## Contact
+
+Working with Edge Agency, or talking about a role: **hello@agencylead.ca** · [agencylead.ca](https://agencylead.ca) · [LinkedIn](https://www.linkedin.com/in/edgeagency/)
 
 ---
 
